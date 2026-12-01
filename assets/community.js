@@ -27,148 +27,141 @@ const POSTS = [
       id: 'post-042',
       slug: 'zhangjiajie-fog-keep-nights-flexible',
       category: 'lifehacks',
-      date: '2026-11-18',
+      date: '18 November 2026',
       tag: 'lifehacks',
       title: 'Do not lock all your Zhangjiajie nights — fog can wipe the views out',
       body: `🌫️ Do not lock all your Zhangjiajie nights — fog can wipe the views out
       
       You booked four nights in Zhangjiajie for the Avatar mountains — and fog takes all four.
       
-      **THE TRAP**
+      THE TRAP
       Zhangjiajie is fog-sensitive: the pillar views and Tianmen Mountain can be a complete washout. One first-timer on a 20-day trip cut Zhangjiajie from 4 nights to 1 because of heavy fog — he could not see Heaven's Gate from Tianmen Mountain at all, skipped the Avatar mountains entirely, and moved on early. If every night is locked in one place, there is nowhere to move to.
       
-      **THE FIX**
+      THE FIX
       Give Zhangjiajie 2–3 nights in good weather, but keep the rest flexible. Book somewhere you can cancel, and keep Wulong or Chongqing as your fallback — the same traveller found both only cloudy, not fogged out, and 4 nights in Chongqing worked well. Check the mountain forecast the morning you go, not the week before, and go up on the clearest day you have.
       
-      **ONE MORE TRAP**
-      Do not try to rescue a fogged-out day by staying longer in the same place and hoping it clears — move on, and come back to the mountains on a clear day if your route allows it. A fog plan matters more than the day count.
-      — Kat`
+      ONE MORE TRAP
+      Do not try to rescue a fogged-out day by staying longer in the same place and hoping it clears — move on, and come back to the mountains on a clear day if your route allows it. A fog plan matters more than the day count.`
   },
   {
       id: 'post-041',
       slug: 'google-maps-amap-baidu-maps-china',
       category: 'lifehacks',
-      date: '2026-11-17',
+      date: '17 November 2026',
       tag: 'lifehacks',
       title: 'Do not use Google Maps in China — use Amap or Baidu Maps',
       body: `🗺️ Do not use Google Maps in China — use Amap or Baidu Maps
       
       You land in China, open the map app you always use — and it does not work.
       
-      **THE TRAP**
+      THE TRAP
       Google Maps is blocked on mainland China networks, so it will not load properly when you arrive. Even with a VPN, the places are outdated, the metro routes are thin, and your location dot can sit hundreds of metres from where you actually are. The app you trust at home is the one to leave behind.
       
-      **THE FIX**
+      THE FIX
       Before you fly, download Amap — Gaode Maps (高德地图), listed as AMap Global in overseas app stores. It has had an English version since January 2025: install it, switch Me > Settings > General > Language > English, and the main services work without logging in. It covers walking, metro, bus and driving in one place. Save your hotel with its Chinese name before you go, and test one route at home so you know it works. Baidu Maps is the other big local app and a good backup, but its search and reviews stay mostly Chinese — so start with Amap. On iPhone, Apple Maps works as a second backup.
       
-      **ONE MORE TRAP**
-      Do not rely on typing English place names — search in these apps works best in Chinese. Save the places you plan to visit with their Chinese names, or screenshot them before you go. And download the app before you fly: Google Play will not load once you are in China.
-      — Kat`
+      ONE MORE TRAP
+      Do not rely on typing English place names — search in these apps works best in Chinese. Save the places you plan to visit with their Chinese names, or screenshot them before you go. And download the app before you fly: Google Play will not load once you are in China.`
   },
   {
       id: 'post-040',
       slug: 'outlook-works-in-china-no-vpn-needed',
       category: 'lifehacks',
-      date: '2026-11-16',
+      date: '16 November 2026',
       tag: 'lifehacks',
       title: 'Outlook works in China — no VPN needed',
       body: `📧 Outlook works in China — no VPN needed
       
       Outlook went down worldwide a few days ago — and that is exactly why this one matters for your trip.
       
-      **THE TRAP**
+      THE TRAP
       Your flight, hotel and ticket confirmations all live in your inbox. If the only way you can reach them in China is through a VPN, and the VPN will not connect on hotel Wi-Fi — or you never set it up before you landed — those confirmations are out of reach right when you need them most.
       
-      **THE FIX**
+      THE FIX
       Outlook is not blocked on mainland China networks. It opens on hotel Wi-Fi and on a local SIM with no VPN needed. Before you fly, move your travel bookings to an Outlook address — forward the confirmations while you are still at home — sign in once, and check they are there. Then you can open your inbox on arrival like normal.
       
-      **ONE MORE TRAP**
-      That outage is the exception that proves the rule: it was on Microsoft's side, not a China block — and it still left people locked out of their inboxes for hours. And Outlook can be slow in China at busy times, so do not rely on a live inbox at the gate — screenshot your tickets and save offline copies before you leave the hotel.
-      — Kat`
+      ONE MORE TRAP
+      That outage is the exception that proves the rule: it was on Microsoft's side, not a China block — and it still left people locked out of their inboxes for hours. And Outlook can be slow in China at busy times, so do not rely on a live inbox at the gate — screenshot your tickets and save offline copies before you leave the hotel.`
   },
   {
       id: 'post-039',
       slug: '12306-seat-map-check-before-you-pay',
      category: 'lifehacks',
-      date: '2026-11-15',
+      date: '15 November 2026',
       tag: 'lifehacks',
       title: '12306 seat choice is not always random — check for the seat map before you pay',
       body: `🚆 12306 seat choice is not always random — check for the seat map before you pay
 
       You booked your train in English and got the seat you did not want — not bad luck, just the English version.
 
-      **THE TRAP**
+      THE TRAP
       The English version used to assign your seat at random, and on some trains it still does. But it now shows a Select Seat grid on many high-speed trains — so "English = no choice" is no longer true for every train.
 
-      **THE FIX**
+      THE FIX
       At checkout, look for "Select Seat" (选座) before you pay. If the grid is there, tap A or F for a window, C or D for an aisle (B is the middle seat). If it is greyed out or missing, switch to the Chinese version (标准版) in Settings — that still shows the preference most reliably. Either way it is a request, not a guarantee: if your preferred spot is gone, the system assigns one at random.
 
-      **ONE MORE TRAP**
-      One traveller reported the payment button stalling on 12306 at the last step. If it happens to you, do not keep tapping it — try Trip.com as a backup (check the fee line at checkout, it varies) or use browser translation on the Chinese site instead.
-      — Kat`},
+      ONE MORE TRAP
+      One traveller reported the payment button stalling on 12306 at the last step. If it happens to you, do not keep tapping it — try Trip.com as a backup (check the fee line at checkout, it varies) or use browser translation on the Chinese site instead.`},
 
   {
     id: 'post-038',
     slug: 'tiananmen-square-free-but-book-it',
     category: 'lifehacks',
-    date: '2026-11-12',
+    date: '12 November 2026',
     tag: 'lifehacks',
     title: 'Tiananmen Square is free — but you still need to book it',
     body: `🏛️ Tiananmen Square is free — but you still need to book it
 
 You booked the Forbidden City, so you can walk across the square to get there — right? Not without a second booking.
 
-**THE TRAP**
+THE TRAP
 Tiananmen Square has no ticket, but entry needs a free real-name reservation, made 1 to 7 days ahead — and there is no same-day booking. A Forbidden City ticket does not get you into the square, and a square reservation does not get you into the Forbidden City or the National Museum. Book each one separately, or you can be turned away at the security perimeter before you even reach the gate you came for.
 
-**THE FIX**
+THE FIX
 Book in the official WeChat mini-program 天安门广场预约参观, under Personal Reservation, with the name and passport number exactly as printed on your passport. Pick the time slot that matches when you actually want to be there — dawn for the flag-raising, then morning, afternoon or evening — and follow the date, slot and entrance on your booking. The web platform does not accept overseas phone numbers, so use the mini-program; if you have no WeChat, someone else can book for you with your passport details. Bring the physical passport you booked with — digital copies are not accepted at the checkpoints.
 
-**ONE MORE TRAP**
-Set up WeChat at home, before you travel: a brand-new account that suddenly appears in Beijing can be restricted, and you do not want to be sorting that out the night before your visit. And allow plenty of time — there are several ID and security checks before you set foot on the square, so do not plan a tight connection to your Forbidden City entry time.
-— Kat`
+ONE MORE TRAP
+Set up WeChat at home, before you travel: a brand-new account that suddenly appears in Beijing can be restricted, and you do not want to be sorting that out the night before your visit. And allow plenty of time — there are several ID and security checks before you set foot on the square, so do not plan a tight connection to your Forbidden City entry time.`
   },
   {
     id: 'post-037',
       slug: '240-hour-visa-free-transit-china-middle-stop',
       category: 'lifehacks',
-      date: '2026-11-09',
+      date: '9 November 2026',
       tag: 'lifehacks',
       title: '240-hour visa-free transit: 10 days in China — but only if China is the middle stop',
       body: `🛂 240-hour visa-free transit: 10 days in China — but only if China is the middle stop
 
       If you are flying through China on the way somewhere else, you may not need a visa at all — but get the route wrong and the airline can stop you at check-in.
 
-      **THE TRAP**
+      THE TRAP
       The 240-hour transit lets passport holders from 57 countries stay in China up to 10 days without a visa — but China has to be the middle stop. Fly home the way you came, with China as a return leg to the same country, and it does not count as transit. And the 240 hours do not start when you land: the clock starts at midnight on the day after you arrive.
 
-      **THE FIX**
+      THE FIX
       Before you book, check three things: your passport is on the 57-country list, your onward ticket goes to a third country or region (US → China → Japan works; US → China → US does not), and you enter through one of the 65 eligible ports. Bring a passport valid for at least three months and a confirmed onward ticket with a date and a seat, and keep your trip inside the 24 provinces the scheme covers.
 
-      **ONE MORE TRAP**
-      Do not confuse this with the 30-day visa-free entry — if your passport is on that list, you do not need the transit route at all. The transit route matters most if you are American, Canadian, Mexican, Brazilian, Chilean or Argentine. And check the list again close to departure: it changed as recently as August 2026, when Kyrgyzstan and Vietnam were added. Border control decides on arrival, so confirm your route before you book.
-      — Kat`
+      ONE MORE TRAP
+      Do not confuse this with the 30-day visa-free entry — if your passport is on that list, you do not need the transit route at all. The transit route matters most if you are American, Canadian, Mexican, Brazilian, Chilean or Argentine. And check the list again close to departure: it changed as recently as August 2026, when Kyrgyzstan and Vietnam were added. Border control decides on arrival, so confirm your route before you book.`
   },
   {
       id: 'post-036',
       slug: 'forbidden-city-tickets-8pm-7-days-ahead',
       category: 'lifehacks',
-      date: '2026-11-08',
+      date: '8 November 2026',
       tag: 'lifehacks',
       title: 'Forbidden City tickets: book at 8pm, exactly 7 days ahead — or you don’t get in',
       body: `🏯 Forbidden City tickets: book at 8pm, exactly 7 days ahead — or you don’t get in
       
       If the Forbidden City is on your Beijing list, don’t leave the ticket until arrival day.
       
-      **THE TRAP**
+      THE TRAP
       There are no tickets at the gate and no same-day tickets. Every date goes on sale at 20:00 Beijing time, exactly 7 days before — so if you want next Sunday, your moment is 8pm this Sunday. Turn up without a booking and you will spend the morning on Tiananmen Square instead.
       
-      **THE FIX**
+      THE FIX
       Set an alarm for 19:58, seven days before your visit, and book on the official Palace Museum site (English version) or its WeChat mini-program, with a passport number for every visitor — then bring that same original passport to the gate. Pick the morning or afternoon session when you book, and note the morning session must enter by 12:00. In winter the ticket is ¥40.
       
-      **ONE MORE TRAP**
-      The Forbidden City is closed every Monday, so don’t burn your 8pm booking on a Monday visit. And if your date shows sold out at 20:02, check again around 20:20 — unpaid orders time out and come back. If it is still gone, pick another day rather than paying a reseller a big markup: the museum says it has authorised no third-party seller.
-      — Kat`
+      ONE MORE TRAP
+      The Forbidden City is closed every Monday, so don’t burn your 8pm booking on a Monday visit. And if your date shows sold out at 20:02, check again around 20:20 — unpaid orders time out and come back. If it is still gone, pick another day rather than paying a reseller a big markup: the museum says it has authorised no third-party seller.`
   },
   {
         id: 'post-035',
@@ -264,9 +257,7 @@ Set up WeChat at home, before you travel: a brand-new account that suddenly appe
                 Monday is the awkward day in Beijing — the Forbidden City and many museums close. This avenue is a street outside, so a Monday stroll still works. Save the palace for another day.
 
                     THE TRAP
-                        Don't leave it for a weekend afternoon. Go on a weekday morning, when the light is best and the crowds are thinner.
-
-                            — Kat`
+                        Don't leave it for a weekend afternoon. Go on a weekday morning, when the light is best and the crowds are thinner.`
   },
   {
         id: 'post-030',
@@ -284,9 +275,7 @@ Set up WeChat at home, before you travel: a brand-new account that suddenly appe
         Check the venue's own page or your booking confirmation for the exact date you are going, not just the season. Book the big sights online in advance with your passport — there is no guaranteed ticket at the gate — and go in the morning, when you have the full day in hand.
         
         ONE MORE TRAP
-        The Forbidden City is closed every Monday. That means Monday 2 November is a no-go, even though Sunday 1 November is open. Don't put your one Beijing palace day on a Monday.
-        
-        — Kat`
+        The Forbidden City is closed every Monday. That means Monday 2 November is a no-go, even though Sunday 1 November is open. Don't put your one Beijing palace day on a Monday.`
   },
   {
       id: 'post-029',
@@ -324,9 +313,7 @@ Set up WeChat at home, before you travel: a brand-new account that suddenly appe
   In person in China for tea, silk, porcelain and crafts, and official brand stores for electronics. Taobao for single pieces delivered to your hotel. 1688 is wholesale and bulk only, usually minimum orders and domestic shipping, so tourists usually need an agent or forwarder. AliExpress and Amazon are easier from abroad, but usually cost more for the same item, with less variety.
   
   DON'T BUY
-  Fake antiques sold as genuine, counterfeit luxury goods, uncertified natural jade, and ivory or animal-product items, which are banned for export.
-  
-  — Kat`},
+  Fake antiques sold as genuine, counterfeit luxury goods, uncertified natural jade, and ivory or animal-product items, which are banned for export.`},
 {
       id: 'post-028',
       slug: 'halloween-in-china-party-not-holiday',
@@ -370,9 +357,7 @@ Set up WeChat at home, before you travel: a brand-new account that suddenly appe
   A SIMPLE PLAN FOR 31 OCTOBER
   In the afternoon, check your venue's official page for that night's hours, costume rules and ticket situation. In the early evening, head to a mall or theme park event if you are with kids, or meet friends for dinner first if you are going out later. Travel in normal clothes, change at the venue, and plan your way home before the night gets late, especially if you are relying on the metro.
   
-  Halloween in China is not about the street. It is about the party you choose to go to. Pick one venue, check its rules, dress up properly, and you will have a much better night than wandering around hoping for trick-or-treating that was never going to happen.
-  
-  — Kat`
+  Halloween in China is not about the street. It is about the party you choose to go to. Pick one venue, check its rules, dress up properly, and you will have a much better night than wandering around hoping for trick-or-treating that was never going to happen.`
   },{
 
     
@@ -426,9 +411,7 @@ WHAT TO PACK
 - Modest clothing for temples: no shorts or bare shoulders
 - Your passport, for every booking and checkpoint
 
-Updated October 2026. Policies and hours change, so confirm with the official notice for each site before you travel.
-
-— Kat
+Updated December 2026. Policies and hours change, so confirm with the official notice for each site before you travel.
 `
   },
   {
@@ -474,8 +457,6 @@ WHAT NOT TO DO
 THE QUICK VERSION
 
 If you have flexible dates, aim for the weeks right after Golden Week. You get the same China with fewer crowds, lower prices and better weather. If you are planning this window, tell me where you are heading and I'll tell you what to pack.
-
-— Kat
 `
   },
   {
@@ -539,8 +520,6 @@ THE HONEST BOTTOM LINE
 Golden Week isn't a trap. It's a date. If you can be flexible, go in the shoulder weeks and you get the best version of China. If those are your only dates, don't cancel. Book early, start early, and plan around the crowds instead of fighting them.
 
 Not sure whether your dates hit a Chinese holiday? Send me your itinerary before you book and I'll check it for you.
-
-— Kat
 `
   },
   {

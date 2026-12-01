@@ -258,8 +258,8 @@
       <span class='empty'>Fill in the details above and your plan will show up here ✨</span>
     </div>
 
-    <a class='planner-cta disabled' id='cta' href='#' target='_blank' rel='noopener'>Get my custom itinerary →</a>
-    <p class='planner-note'>You'll continue the chat with Kat on WhatsApp - no payment needed to start.</p>
+    <a class='planner-cta disabled' id='cta' href='#'>Get my custom itinerary →</a>
+    <p class='planner-note'>Your draft plan opens instantly - fine-tune it with Kat on WhatsApp anytime.</p>
   </section>
 </main>
 
@@ -402,13 +402,24 @@
       if(dl2) lines.push('📍 Destinations: '+dl2);
       if(state.style) lines.push('🎨 Style: '+state.style);
       if(state.care.length) lines.push('✨ Care about: '+state.care.join(', '));
-      lines.push('','Looking forward to it! 🙂');
-      cta.href = 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(lines.join('\n'));
+      lines.push('','I\'ve seen the draft plan - I\'d love it more detailed / tweaked. 🙂');
+      window.__katWaText = lines.join('\n');
+      cta.href = 'plan-result.html?plan=demo-chengdu';
     } else {
       cta.classList.add('disabled');
       cta.removeAttribute('href');
     }
   }
+
+  // save form intake before jumping to the plan page
+  cta.addEventListener('click', function(e){
+    if(cta.classList.contains('disabled')){ e.preventDefault(); return; }
+    try {
+      var payload = JSON.parse(JSON.stringify(state));
+      payload.waText = window.__katWaText || '';
+      localStorage.setItem('katIntake', JSON.stringify(payload));
+    } catch(err){}
+  });
 
   refresh();
 })();

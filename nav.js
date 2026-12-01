@@ -208,7 +208,7 @@ function buildNav(rootPath) {
 
       <!--<div class="nav-item" data-nav="services">
         <button class="nav-link-btn" aria-haspopup="true" aria-expanded="false" onclick="rcToggleDropdown(this)">
-          Updated October 2026 September 2026 Can Help
+          Updated December 2026 September 2026 Can Help
           <svg class="nav-caret" width="9" height="6" viewBox="0 0 9 6" fill="none"><path d="M1 1L4.5 5L8 1" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
        </button>
        <div class="nav-dropdown-panel">${servicesLinks}</div>

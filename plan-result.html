@@ -229,14 +229,39 @@
 
   // ── load plan ──────────────────────────────────────────────
   var planId = new URLSearchParams(location.search).get('plan');
+  // intake data saved by start-planning.html form
+  var intake = null;
+  try { intake = JSON.parse(localStorage.getItem('katIntake') || 'null'); } catch(e){ intake = null; }
+  // visitor came from the form (no plan id in URL) → serve the sample plan personalised with their details
+  if(!planId && intake && intake.name) planId = 'demo-chengdu';
   if(!planId){
     $('prEmpty').style.display = 'block';
     return;
   }
   fetch('data/plans/' + encodeURIComponent(planId) + '.json')
     .then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); })
-    .then(function(data){ PLAN = data; render(data); })
+    .then(function(data){
+      if(intake) applyIntake(data);
+      PLAN = data;
+      render(data);
+    })
     .catch(function(){ $('prError').style.display = 'block'; });
+
+  // ── personalise plan with form intake ──────────────────────
+  function applyIntake(P){
+    if(intake.name) P.travelerName = intake.name;
+    if(intake.arrival) P.arrival = intake.arrival;
+    if(intake.departure) P.departure = intake.departure;
+    if(intake.total){
+      P.travelers = intake.total + ' traveler' + (parseInt(intake.total,10) > 1 ? 's' : '') +
+        (parseInt(intake.kids,10) > 0 ? ' · ' + intake.kids + ' kid' + (parseInt(intake.kids,10) > 1 ? 's' : '') + ' under 12' : '');
+    }
+    if(intake.budget) P.estCost = '~' + Number(intake.budget).toLocaleString() + ' ' + (intake.currency || 'USD') + ' per person';
+    if(intake.style) P.style = intake.style;
+    if(intake.name){
+      P.katNote = 'I drafted this around what you told me' + (intake.style ? ' (' + intake.style.toLowerCase() + ' style)' : '') + '. Read each card - and if anything doesn\u2019t feel right, message me and I\u2019ll redo it by hand.';
+    }
+  }
 
   // ── render ─────────────────────────────────────────────────
   function fmtDate(d){
@@ -336,10 +361,10 @@
       }).join('') + '</div>';
 
     // WhatsApp CTA
-    var waText = 'Hi Kat! 🇨🇳 I\u2019ve read my ' + P.destination + ' plan (' + (P.planId||'') + ') - a few things I\u2019d love to tweak:';
+    var waText = (intake && intake.waText) ? intake.waText : 'Hi Kat! 🇨🇳 I\u2019ve read my ' + P.destination + ' plan (' + (P.planId||'') + ') - a few things I\u2019d love to tweak:';
     h += '<div class="wa-card"><div class="wa-icon">💬</div>' +
-      '<p><b>Not quite your trip?</b><br>Tell me what feels off and I\u2019ll rebuild this plan by hand - no bots, just me.</p>' +
-      '<a href="https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(waText) + '" target="_blank" rel="noopener">WhatsApp Kat</a></div>';
+      '<p><b>Not quite your trip?</b><br>Chat with Kat and she\u2019ll build a more detailed plan by hand - no bots, just her.</p>' +
+      '<a href="https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(waText) + '" target="_blank" rel="noopener">💬 Chat with Kat</a></div>';
 
     h += '</div>';
     return h;
