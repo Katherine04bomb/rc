@@ -24,6 +24,67 @@
 const POSTS = [
   // ── ADD NEW POSTS AT THE TOP ────────────────────────────── 
   {
+    id: 'post-044',
+    slug: 'chinese-cuisine-unesco-heritage-list',
+    category: 'news',
+    date: '2 December 2026',
+    tag: 'news',
+    title: '🥟 Chinese cuisine is now on UNESCO\'s heritage list — here is how to eat like it',
+    body: `🥟 Chinese cuisine is now on UNESCO's heritage list
+
+On 1 December 2026, UNESCO added Chinese cuisine to its Representative List of the Intangible Cultural Heritage of Humanity. The decision was made at a UNESCO committee meeting in Xiamen. If you are planning a trip, this is a good excuse to plan it around food.
+
+WHAT WAS ACTUALLY RECOGNISED
+Not one dish. The official title is "Chinese cuisine: knowledge and practices of the Chinese people regarding the preparation and enjoyment of food". It covers the whole system: how people choose, prepare, combine and cook ingredients, and how they share a meal. The nomination drew on 82 nationally recognised heritage elements from across China. With this listing, China has 46 elements on UNESCO's heritage lists, the most of any country. It joins traditional tea processing (2022) and Spring Festival (2024).
+
+WHAT IT MEANS FOR YOUR TRIP
+Nothing changes at the border, in restaurants or on your bill. There are no new rules and no new prices. What it does confirm is what every visitor finds out quickly: "Chinese food" is not one cuisine. It is dozens of regional ones. Hot pot in Chengdu, dim sum in Guangzhou, Peking duck in Beijing and hand-pulled noodles in Lanzhou are completely different experiences.
+
+HOW TO EAT WELL
+- Eat the local speciality in each city. Our Cities page shows what each place is best for, so you can pick stops partly by food.
+- Use Dianping to see where locals queue. Our Dianping guide explains how, even if you cannot read Chinese.
+- Order a few dishes to share. Meals are usually family-style, so a group gets to try far more.
+- Sort out payment before you fly. Kory arrived with only foreign cards and was stuck without cash. Set up Alipay or WeChat Pay at home and test it.
+
+WHAT NOT TO DO
+- Don't expect the "Chinese food" from home. Many dishes you know are local adaptations, and the real menu will surprise you.
+- Don't eat only at restaurants next to the big sights. Walk two streets away and prices and quality both improve.
+- Don't panic if there is no English menu. Use the picture menu or the QR menu, and download a translation app before you fly. Our food guide has the details.
+
+Updated December 2026.`
+  },
+  {
+    id: 'post-043',
+    slug: 'china-visa-free-extended-2028',
+    category: 'news',
+    date: '2 December 2026',
+    tag: 'visa',
+    title: '🇨🇳 China extends 30-day visa-free entry for 49 countries until 31 December 2028',
+    body: `🇨🇳 China extends 30-day visa-free entry until 31 December 2028
+
+Big news if you are planning a trip for 2027 or 2028. On 1 December 2026, China's Foreign Ministry announced that visa-free entry for 49 countries now runs until midnight on 31 December 2028. Before this, most of these countries were due to expire on 31 December 2026. That is two more years of certainty for your planning.
+
+WHAT CHANGED
+Only the end date. Ordinary passport holders from the 49 countries can still enter for up to 30 days for tourism, business, visiting family or friends, exchange visits, or transit. Brunei also has 30-day visa-free entry, with no end date set. Russia's end date moves from 2027 to 2028 as well.
+
+WHO IS COVERED
+The list includes the UK, Canada, Australia, New Zealand, Ireland, Japan, South Korea, Germany, France, Italy, Spain and much of Europe, plus Brazil, Argentina, Chile, Peru, Uruguay and several Gulf countries. The United States is not on the list. Check our Visa page for your country before you book.
+
+HOW THE 30 DAYS WORK
+- The count starts the day after you arrive.
+- You can make repeat visa-free trips, as long as each visit follows the rules.
+- No work, study or journalism on visa-free entry.
+- If you want to stay longer than 30 days, you need a visa before you fly.
+
+WHAT NOT TO DO
+- Don't assume the policy is permanent. It is extended, not made permanent, so check again before booking trips beyond 2028.
+- Don't skip the arrival card. It is free, and you can fill it in before you fly or on arrival on the official National Immigration Administration website.
+- Don't arrive without paperwork. Chinese authorities recommend carrying your hotel booking, onward ticket or an invitation letter.
+- Don't mix this up with the 240-hour transit policy. That is a separate rule for people passing through China to a third country.
+
+Source: China's Ministry of Foreign Affairs consular notice of 1 December 2026, also reported by Reuters. Updated December 2026.`
+  },
+  {
       id: 'post-042',
       slug: 'zhangjiajie-fog-keep-nights-flexible',
       category: 'lifehacks',
