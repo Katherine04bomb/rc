@@ -43,9 +43,9 @@ const RC_CONFIG = {
     "Hi Kat! I'm planning a trip to China and had a question from your site.",
 
   // ── 免费 PDF 指南 ────────────────────────────────────────
-  // 把 PDF 文件放到 assets/pdfs/ 目录（如 assets/pdfs/china-guide.pdf），
+  // 把 PDF 文件放到 assets/pdf/ 目录（如 assets/pdf/china-ready-checklist.pdf），
   // 访客填完邮箱后会自动看到"立即下载"按钮，不用等邮件。
-  pdfUrl: 'assets/pdfs/china-guide.pdf',    // TODO: 确保文件存在
+  pdfUrl: '/assets/pdf/china-ready-checklist.pdf',    // file lives in assets/pdf/
 
   // ── Kat 小人头像（右下角悬浮按钮）────────────────────────
   // 透明背景 PNG，放到 assets/ 目录（如 assets/kat-avatar.png）。

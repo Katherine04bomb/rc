@@ -36,6 +36,9 @@ TODAY = date.today().isoformat()
 
 SKIP_DIRS = {'_builder', '.git', 'node_modules'}
 
+# Pages that must stay out of sitemap.xml (user-specific result page, noindex).
+SKIP_PAGES = {'plan-result.html'}
+
 
 # ---------------------------------------------------------------- helpers
 
@@ -48,6 +51,8 @@ def find_html_pages():
             if not fn.endswith('.html') or fn == '404.html':
                 continue
             rel = os.path.relpath(os.path.join(dirpath, fn), ROOT).replace(os.sep, '/')
+            if rel in SKIP_PAGES:
+                continue
             if rel == 'index.html':
                 urls.append('')
             elif fn == 'index.html':
