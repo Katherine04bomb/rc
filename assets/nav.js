@@ -254,6 +254,15 @@ function buildNav(rootPath) {
           </ul>
         </div>
         <div class="rc-footer-col">
+          <h4>Kat's travel picks</h4>
+          <ul>
+            <li><a href="https://airalo.tpk.lu/mLK4iqUE" target="_blank" rel="sponsored noopener">Airalo eSIM for China</a></li>
+            <li><a href="https://lotusflareinc.pxf.io/yZxAob" target="_blank" rel="sponsored noopener">Nomad eSIM</a></li>
+            <li><a href="https://www.trip.com/t/Qynj8WBGxV2" target="_blank" rel="sponsored noopener">Hotels on Trip.com</a></li>
+            <li><a href="https://safetywing.com/nomad-insurance?referenceID=26588431&utm_source=26588431&utm_medium=Ambassador" target="_blank" rel="sponsored noopener">SafetyWing insurance</a></li>
+          </ul>
+        </div>
+        <div class="rc-footer-col">
           <h4>Stay in touch</h4>
           <p class="rc-footer-closing">"No guide can capture China. You have to feel it yourself. I'll be here when you do."</p>
           <form class="rc-footer-form" action="https://formspree.io/f/mnjypvzn" method="POST">
