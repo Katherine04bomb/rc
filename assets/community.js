@@ -24,6 +24,24 @@
 const POSTS = [
   // ── ADD NEW POSTS AT THE TOP ────────────────────────────── 
   {
+    id: 'post-045',
+    slug: 'christmas-in-china-2026',
+    category: 'news',
+    date: '25 December 2026',
+    tag: 'news',
+    title: '🎄 Merry Christmas from China! I have a present for you',
+    body: `🎄 Merry Christmas from China!
+
+It's not a public holiday here, so today is a normal Friday. But the malls go all out with trees and lights, and on Christmas Eve some people give each other apples. Why? Christmas Eve is 平安夜 (píng'ān yè), "peaceful night", and apple is 苹果 (píngguǒ). Píng and píng!
+
+YOUR PRESENT
+For 49 countries, visa-free entry to China now runs to the end of 2028. My post about the extension explains what that means for you. US friends, this one isn't for you, but check out the 240-hour transit on our Visa page.
+
+Thinking of coming in 2027? Tell me where, and I'll tell you what to watch out for.
+
+Your friend in China, Kat`
+  },
+  {
     id: 'post-044',
     slug: 'chinese-cuisine-unesco-heritage-list',
     category: 'news',
