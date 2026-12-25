@@ -746,7 +746,7 @@ function loadGetReady() {
       <button class="modal-close" onclick="closeModal('customs-modal')">×</button>
     </div>
     <div class="modal-body">
-      <div class="modal-note" style="margin-bottom:16px">📝 <strong>Pro tip:</strong> You can fill in your Arrival Card online up to 3 days before you land — saves a lot of time at immigration. Search "中国入境卡网上填报" or ask your airline at check-in.</div>
+      <div class="modal-note" style="margin-bottom:16px">📝 <strong>Pro tip:</strong> You can fill in your Arrival Card online up to 3 days before you land — saves a lot of time at immigration. Search "NIA 12367" (the official immigration app, free) or ask your airline at check-in.</div>
       <div class="info-grid">
         <div class="info-card"><div class="info-card-title">✈️ On the Plane</div><ul class="info-list">
           <li>Fill in your Arrival Card — on the plane or online in advance</li>
@@ -762,7 +762,7 @@ function loadGetReady() {
         </ul></div>
         <div class="info-card"><div class="info-card-title">🧳 Customs Declaration</div><ul class="info-list">
           <li>Most travellers use the green "Nothing to Declare" channel</li>
-          <li>You can bring up to ¥5,000 RMB cash without declaring</li>
+          <li>You can bring up to ¥20,000 RMB cash without declaring</li>
           <li>Don't bring fresh fruit, meat, or dairy from abroad</li>
           <li>Personal electronics are fine — power banks need CCC certification mark</li>
         </ul></div>
@@ -849,7 +849,7 @@ function loadGetReady() {
       <button class="modal-close" onclick="closeModal('customs-modal')">×</button>
     </div>
     <div class="modal-body">
-      <div class="modal-note" style="margin-bottom:16px">📝 <strong>Pro tip:</strong> You can fill in your Arrival Card online up to 3 days before you land — saves a lot of time at immigration. Search "中国入境卡网上填报" or ask your airline at check-in.</div>
+      <div class="modal-note" style="margin-bottom:16px">📝 <strong>Pro tip:</strong> You can fill in your Arrival Card online up to 3 days before you land — saves a lot of time at immigration. Search "NIA 12367" (the official immigration app, free) or ask your airline at check-in.</div>
       <div class="info-grid">
         <div class="info-card"><div class="info-card-title">✈️ On the Plane</div><ul class="info-list">
           <li>Fill in your Arrival Card — on the plane or online in advance</li>
@@ -865,7 +865,7 @@ function loadGetReady() {
         </ul></div>
         <div class="info-card"><div class="info-card-title">🧳 Customs Declaration</div><ul class="info-list">
           <li>Most travellers use the green "Nothing to Declare" channel</li>
-          <li>You can bring up to ¥5,000 RMB cash without declaring</li>
+          <li>You can bring up to ¥20,000 RMB cash without declaring</li>
           <li>Don't bring fresh fruit, meat, or dairy from abroad</li>
           <li>Personal electronics are fine — power banks need CCC certification mark</li>
         </ul></div>
