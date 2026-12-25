@@ -950,8 +950,12 @@ PS — if you grew up in Hong Kong, Singapore or Malaysia, you already use the B
     category: 'news',
     date: '13 July 2026',
     tag: 'visa',
-    title: '🇩🇪 Germany now eligible for 15-day visa-free entry to China',
-    body: `Big update for my German friends — as of July 2026, German passport holders can enter China visa-free for up to 15 days. This joins the growing list of countries that China has opened visa-free access to over the past year, including France, Switzerland, Italy, Spain, the Netherlands, Malaysia, and Singapore. The full list now covers over 15 countries. No visa application, no paperwork — just show up with your passport. Check your country's status before booking.`
+    title: '🇩🇪 Germany: visa-free entry to China is up to 30 days',
+    body: `German passport holders can enter China visa-free for up to 30 days for tourism, business, visiting family or friends, exchange visits, or transit. On 1 December 2026, China extended this policy for Germany and 48 other countries until 31 December 2028.
+
+Before you book, check the full list on our Visa page. Stays longer than 30 days, or trips that do not fit those purposes, need a visa before you travel.
+
+Updated December 2026.`
   },
   {
     id: 'post-012',
